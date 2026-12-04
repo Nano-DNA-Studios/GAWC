@@ -132,6 +132,7 @@ Has the latest version of Node JS Installed, used for Node JS and Web Developmen
 Has the latest version of Python3 Installed, used for Python Related Projects.
 
 # License
+
 This project is available under the NanoDNA Community License 1.0.
 
 Individuals may use and modify the project for personal, hobby, educational, or research purposes outside the work or operations of a business or institution. Qualifying small businesses may use and modify it for their own project if they have no more than 20 people and no more than USD $10,000 in project revenue during the preceding rolling 12-month period.
